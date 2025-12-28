@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Scientific Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <h1>Scientific Calculator</h1>
+    <p class="tagline">Elegant • Powerful • Mathematical</p>
+    <div class="inputs">
+        <input type="number" id="num1" placeholder="Number A">
+        <input type="number" id="num2" placeholder="Number B (optional)">
+    </div>
+    <div class="keys">
+        <button onclick="add()">+</button>
+        <button onclick="sub()">−</button>
+        <button onclick="mul()">×</button>
+        <button onclick="div()">÷</button>
+        <button onclick="mod()">%</button>
+        <button onclick="minimum()">Min</button>
+        <button onclick="maximum()">Max</button>
+        <button onclick="power()">xʸ</button>
+        <button onclick="square()">x²</button>
+        <button onclick="cube()">x³</button>
+        <button onclick="sqrtNum()">√x</button>
+        <button onclick="absolute()">|x|</button>
+        <button onclick="ceiling()">Ceil</button>
+        <button onclick="floorNum()">Floor</button>
+        <button onclick="roundNum()">Round</button>
+        <button onclick="rintNum()">Rint</button>
+        <button onclick="randomNum()">Random</button>
+        <button onclick="sin()">sin</button>
+        <button onclick="cos()">cos</button>
+        <button onclick="tan()">tan</button>
+        <button onclick="sec()">sec</button>
+        <button onclick="cosec()">cosec</button>
+        <button onclick="cot()">cot</button>
+        <button onclick="degToRad()">Deg→Rad</button>
+        <button onclick="radToDeg()">Rad→Deg</button>
+        <button onclick="log()">ln</button>
+        <button onclick="log10()">log10</button>
+        <button onclick="antilog()">antilog</button>
+        <button onclick="expo()">eˣ</button>
+        <button onclick="factorial()">n!</button>
+        <button onclick="prime()">Prime?</button>
+        <button onclick="gcd()">GCD</button>
+        <button onclick="lcm()">LCM</button>
+        <button onclick="fibonacci()">Fibo</button>
+        <button onclick="showLinear1()">Linear (1 var)</button>
+        <button onclick="showQuadratic()">Quadratic</button>
+        <button onclick="showLinear2()">Linear (2 var)</button>
+    </div>
+    <div class="panel" id="linear1Panel">
+        <h3>Linear Equation (ax + b = 0)</h3>
+        <input type="number" id="l1a" placeholder="a">
+        <input type="number" id="l1b" placeholder="b">
+        <button onclick="solveLinear1()">Solve</button>
+    </div>
+    <div class="panel" id="quadraticPanel">
+        <h3>Quadratic Equation (ax² + bx + c = 0)</h3>
+        <input type="number" id="qa" placeholder="a">
+        <input type="number" id="qb" placeholder="b">
+        <input type="number" id="qc" placeholder="c">
+        <button onclick="solveQuadratic()">Solve</button>
+    </div>
+    <div class="panel" id="linear2Panel">
+        <h3>Linear Equations (2 Variables)</h3>
+        <p>a₁x + b₁y = c₁</p>
+        <input type="number" id="a1" placeholder="a₁">
+        <input type="number" id="b1" placeholder="b₁">
+        <input type="number" id="c1" placeholder="c₁">
+        <p>a₂x + b₂y = c₂</p>
+        <input type="number" id="a2" placeholder="a₂">
+        <input type="number" id="b2" placeholder="b₂">
+        <input type="number" id="c2" placeholder="c₂">
+        <button onclick="solveLinear2()">Solve</button>
+    </div>
+    <div class="result" id="result">Result will appear here</div>
+    <p class="footer">Programmed by <span>Adrita</span></p>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
